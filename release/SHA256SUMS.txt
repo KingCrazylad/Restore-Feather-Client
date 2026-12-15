@@ -1,0 +1,2 @@
+bad8ee9141a8b73f35041441300720f5a7a5fa619e40a3c483161fd4a8af8edd  Feather-Friends-Windows-x64.zip
+895396ce6c17abff19d91695bd07dfd7623894116495803d77a1fd5b42ddd2ec  Feather-Friends.exe
