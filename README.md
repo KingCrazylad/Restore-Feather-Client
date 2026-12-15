@@ -54,7 +54,7 @@ git push origin v1.0.0
 
 The workflow runs tests on pushes to main and pull requests. A pushed version tag such as `v1.0.0` builds and publishes a GitHub Release. Only the publishing job requests write access. Your repository must allow GitHub Actions. Use a new version tag for each release.
 
-Share `https://github.com/OWNER/feather-friends/releases/latest` once the workflow succeeds. GitHub's green **Code** button downloads source code. The **Releases** page hosts the Windows app.
+Share `https://github.com/KingCrazylad/Restore-Feather-Client/tree/main` once the workflow succeeds. GitHub's green **Code** button downloads source code. The **Releases** page hosts the Windows app.
 
 ## Code and trust boundaries
 
@@ -65,5 +65,3 @@ Share `https://github.com/OWNER/feather-friends/releases/latest` once the workfl
 - The separate Friends runtime requires player registration before play. Its owner and authorized admins can see the Minecraft username, launcher ID and first registration date. Its account sign-in, game features and service policies remain outside this repository.
 
 ## License
-
-MIT applies to the original launcher code in this repository. Third-party software, trademarks, services and game assets remain under their respective terms. This is an independent community project unaffiliated with Feather, Mojang or Microsoft.
