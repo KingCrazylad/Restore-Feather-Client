@@ -5,8 +5,8 @@ Feather Friends Open is an unofficial, open-source Windows launcher for players 
 ## Download and run
 
 1. Open **Releases** on the right side of the GitHub repository.
-2. Download **Feather-Friends-Windows-x64.zip** and extract it. Keep the launcher and verifier together.
-3. Run **Feather-Friends.exe**. The launcher verifies a compatible installed runtime first. You can also download the EXE alone for built-in .NET verification.
+2. Download **Feather Windows-x64.zip** and extract it. Keep the launcher and verifier together.
+3. Run **Feather.exe**. The launcher verifies a compatible installed runtime first. You can also download the EXE alone for built-in .NET verification.
 
 Requires 64-bit Windows 10 or 11, .NET Framework 4.8, and a matching Feather Friends v26 runtime. These builds are unsigned. If a security tool blocks a file, leave it blocked and report the version and detection name to the maintainer.
 
